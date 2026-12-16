@@ -5,4 +5,4 @@
 | KDDI | Kenichi Yamamoto | yamamoto0104 |
 | KDDI | Toshi Wakayama | ToshiWakayama-KDDI |
 | Orange | Gilles Renoux | GillesInnov35 |
-| Telefonica | Fernando Prado | fernandopradocabrillo |
+| Telefonica | Alberto Ramos | albertoramosmonagas |
